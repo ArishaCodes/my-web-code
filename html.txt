@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- ===============================================
+       ✅ PRIMARY SEO META TAGS
+  ================================================ -->
+  <title>Pixel Peak Agency | Web Development, Video Editing & Graphic Design Services</title>
+  <meta name="description" content="Pixel Peak Agency offers premium web development, video editing & graphic design services. E-commerce websites from $50, social media videos from $15, logo design from $15. Fast delivery, free revisions. Get started today!" />
+  <meta name="keywords" content="web development agency, e-commerce website design, food delivery website, business website, video editing services, YouTube vlog editing, social media video editing, logo design, graphic design, business card design, thumbnail design, social media posts design, pixel peak agency, affordable web design, professional video editor, digital agency" />
+  <meta name="author" content="Pixel Peak Agency" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="revisit-after" content="7 days" />
+  <meta name="language" content="English" />
+  <meta name="rating" content="general" />
+  <meta name="category" content="Digital Agency, Web Development, Graphic Design, Video Editing" />
+  <meta name="coverage" content="Worldwide" />
+  <meta name="distribution" content="Global" />
+
+  <!-- ===============================================
+       ✅ CANONICAL URL
+  ================================================ -->
+  <link rel="canonical" href="https://www.pixelpeakagency.com/" />
+
+  <!-- ===============================================
+       ✅ OPEN GRAPH (FACEBOOK / LINKEDIN / WHATSAPP)
+  ================================================ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.pixelpeakagency.com/" />
+  <meta property="og:site_name" content="Pixel Peak Agency" />
+  <meta property="og:title" content="Pixel Peak Agency | Premium Web, Video & Design Services" />
+  <meta property="og:description" content="Professional web development, video editing & graphic design — starting from $10. 150+ happy clients worldwide. Fast delivery. Free revisions. Order now!" />
+  <meta property="og:image" content="https://www.pixelpeakagency.com/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Pixel Peak Agency - Premium Digital Services" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- ===============================================
+       ✅ TWITTER CARD
+  ================================================ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@PixelPeakAgency" />
+  <meta name="twitter:creator" content="@PixelPeakAgency" />
+  <meta name="twitter:title" content="Pixel Peak Agency | Web, Video & Design Services" />
+  <meta name="twitter:description" content="Premium digital services — websites from $50, video editing from $15, logo design from $15. 150+ clients served globally. Order today!" />
+  <meta name="twitter:image" content="https://www.pixelpeakagency.com/assets/twitter-card.jpg" />
+  <meta name="twitter:image:alt" content="Pixel Peak Agency Services" />
+
+  <!-- ===============================================
+       ✅ FAVICON & APP ICONS
+  ================================================ -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="msapplication-TileColor" content="#7c3aed" />
+  <meta name="theme-color" content="#050508" />
+
+  <!-- ===============================================
+       ✅ PRECONNECT / DNS PREFETCH (Speed)
+  ================================================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+
+  <!-- ===============================================
+       ✅ GOOGLE FONTS
+  ================================================ -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===============================================
+       ✅ JSON-LD STRUCTURED DATA (SCHEMA.ORG)
+  ================================================ -->
+
+  <!-- Organization Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://www.pixelpeakagency.com/#organization",
+    "name": "Pixel Peak Agency",
+    "url": "https://www.pixelpeakagency.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pixelpeakagency.com/assets/logo.png",
+      "width": 200,
+      "height": 60
+    },
+    "image": "https://www.pixelpeakagency.com/assets/og-image.jpg",
+    "description": "Pixel Peak Agency is a premium digital agency offering web development, video editing, and graphic design services to clients worldwide.",
+    "email": "hello@pixelpeakagency.com",
+    "telephone": "+1-555-000-0000",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "PK",
+      "addressRegion": "Karachi"
+    },
+    "foundingDate": "2024",
+    "numberOfEmployees": {"@type": "QuantitativeValue", "value": 10},
+    "priceRange": "$10 - $60",
+    "currenciesAccepted": "USD",
+    "paymentAccepted": "PayPal, Credit Card, Bank Transfer, Crypto",
+    "openingHours": "Mo-Sa 09:00-22:00",
+    "sameAs": [
+      "https://www.facebook.com/pixelpeakagency",
+      "https://www.instagram.com/pixelpeakagency",
+      "https://www.twitter.com/pixelpeakagency",
+      "https://www.youtube.com/@pixelpeakagency",
+      "https://www.linkedin.com/company/pixelpeakagency"
+    ],
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+1-555-000-0000",
+        "contactType": "customer service",
+        "availableLanguage": ["English", "Urdu"],
+        "contactOption": "TollFree",
+        "areaServed": "Worldwide"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Website Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://www.pixelpeakagency.com/#website",
+    "url": "https://www.pixelpeakagency.com",
+    "name": "Pixel Peak Agency",
+    "description": "Premium Web Development, Video Editing & Graphic Design Services",
+    "publisher": {"@id": "https://www.pixelpeakagency.com/#organization"},
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.pixelpeakagency.com/?s={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    },
+    "inLanguage": "en-US"
+  }
+  </script>
+
+  <!-- Services Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Pixel Peak Agency Services",
+    "description": "All digital services offered by Pixel Peak Agency",
+    "numberOfItems": 9,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Service",
+          "@id": "https://www.pixelpeakagency.com/#ecommerce-website",
+          "name": "E-Commerce Website Development",
+          "description": "Full-featured online store with product listings, shopping cart, payment integration, and admin panel.",
+          "provider": {"@id": "https://www.pixelpeakagency.com/#organization"},
+          "offers": {
+            "@type": "Offer",
+            "price": "50",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.pixelpeakagency.com/#services"
+          },
+          "areaServed": "Worldwide",
+          "serviceType": "Web Development"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Service",
+          "@id": "https://www.pixelpeakagency.com/#food-delivery-website",
+          "name": "Food Delivery Website Development",
+          "description": "Restaurant & food delivery platform with menu management, order tracking, and delivery system.",
+          "provider": {"@id": "https://www.pixelpeakagency.com/#organization"},
+          "offers": {
+            "@type": "Offer",
+            "price": "50",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          "serviceType": "Web Development"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Service",
+          "@id": "https://www.pixelpeakagency.com/#business-website",
+          "name": "Business Website Development",
+          "description": "Professional business website with services, contact forms, and brand identity.",
+          "provider": {"@id": "https://www.pixelpeakagency.com/#organization"},
+          "offers": {
+            "@type": "Offer",
+            "price": "50",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          "serviceType": "Web Development"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Service",
+          "@id": "https://www.pixelpeakagency.com/#social-media-video",
+          "name": "Social Media Video Editing",
+          "description": "Reels, TikToks, Shorts — snappy vertical edits optimized for maximum views and engagement.",
+          "provider": {"@id": "https://www.pixelpeakagency.com/#organization"},
+          "offers": {
+            "@type": "Offer",
+            "price": "15",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          "serviceType": "Video Editing"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Service",
+          "@id": "https://www.pixelpeakagency.com/#youtube-editing",
+          "name": "YouTube Vlog Editing",
+          "description": "Full long-form YouTube video editing with storytelling, transitions, and color grading.",
+          "provider": {"@id": "https://www.pixelpeakagency.com/#organization"},
+          "offers": {
+            "@type": "Offer",
+            "price": "60",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          "serviceType": "Video Editing"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Service",
+          "@id": "https://www.pixelpeakagency.com/#logo-design",
+          "name": "Logo Design",
+          "description": "Unique, professional logo that captures your brand identity. All formats included.",
+          "provider": {"@id": "https://www.pixelpeakagency.com/#organization"},
+          "offers": {
+            "@type": "Offer",
+            "price": "15",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          "serviceType": "Graphic Design"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "Service",
+          "@id": "https://www.pixelpeakagency.com/#business-card",
+          "name": "Business Card Design",
+          "description": "Premium front & back business card design that makes a lasting first impression.",
+          "provider": {"@id": "https://www.pixelpeakagency.com/#organization"},
+          "offers": {
+            "@type": "Offer",
+            "price": "10",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          "serviceType": "Graphic Design"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "Service",
+          "@id": "https://www.pixelpeakagency.com/#thumbnail-design",
+          "name": "YouTube Thumbnail Design",
+          "description": "Click-worthy YouTube thumbnails designed to drive maximum CTR.",
+          "provider": {"@id": "https://www.pixelpeakagency.com/#organization"},
+          "offers": {
+            "@type": "Offer",
+            "price": "20",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          "serviceType": "Graphic Design"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "Service",
+          "@id": "https://www.pixelpeakagency.com/#social-media-design",
+          "name": "Social Media Posts & Ads Design",
+          "description": "Complete social media graphic pack — posts, stories, and ads for every platform.",
+          "provider": {"@id": "https://www.pixelpeakagency.com/#organization"},
+          "offers": {
+            "@type": "Offer",
+            "price": "40",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          "serviceType": "Graphic Design"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does a website cost at Pixel Peak Agency?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our website development services start at $50 per project. This includes e-commerce websites, food delivery websites, and business websites — all fully responsive and SEO optimized."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does it take to build a website?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Websites are typically delivered in 5–10 business days. Video editing takes 1–4 days, and graphic designs are delivered within 24–48 hours."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you offer free revisions?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes! All our services include free revisions until you are 100% satisfied with the result. We never close a project until you love it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What video editing services do you offer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We offer Social Media Video Editing (Reels, TikToks, Shorts) starting at $15, and YouTube Vlog Editing starting at $60 per video."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I place an order?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Simply visit our services section, choose your desired service, click 'Order Now', fill in your details and submit. We'll contact you within 24 hours to get started."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What graphic design services does Pixel Peak Agency offer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We offer Logo Design ($15), Business Card Design ($10), YouTube Thumbnail Design ($20), and Social Media Posts & Ads Design ($40)."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Breadcrumb Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.pixelpeakagency.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.pixelpeakagency.com/#services"},
+      {"@type": "ListItem", "position": 3, "name": "Portfolio", "item": "https://www.pixelpeakagency.com/#portfolio"},
+      {"@type": "ListItem", "position": 4, "name": "Contact", "item": "https://www.pixelpeakagency.com/#contact"}
+    ]
+  }
+  </script>
+
+  <!-- Review/Rating Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Pixel Peak Agency",
+    "url": "https://www.pixelpeakagency.com",
+    "image": "https://www.pixelpeakagency.com/assets/og-image.jpg",
+    "priceRange": "$10 - $60",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "85",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "review": [
+      {
+        "@type": "Review",
+        "author": {"@type": "Person", "name": "Ahmed Al-Rashid"},
+        "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+        "reviewBody": "Pixel Peak built my e-commerce store in record time. The design is stunning and my sales tripled within the first month!"
+      },
+      {
+        "@type": "Review",
+        "author": {"@type": "Person", "name": "Sarah Johnson"},
+        "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+        "reviewBody": "Their video editing is absolutely cinematic. My YouTube channel grew from 2K to 50K subs after switching to Pixel Peak."
+      }
+    ]
+  }
+  </script>
+
+  <!-- ===============================================
+       ✅ GOOGLE TAG MANAGER (Analytics)
+  ================================================ -->
+  <script>
+    // Replace GTM-XXXXXXX with your actual Google Tag Manager ID
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-XXXXXXX');
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #050508;
+      --bg-secondary: #0d0d14;
+      --bg-card: #111118;
+      --bg-card-hover: #16161f;
+      --accent: #7c3aed;
+      --accent-light: #a855f7;
+      --accent-glow: rgba(124, 58, 237, 0.3);
+      --accent2: #06b6d4;
+      --accent2-glow: rgba(6, 182, 212, 0.2);
+      --gold: #f59e0b;
+      --text-primary: #f1f0ff;
+      --text-secondary: #8b8a9a;
+      --text-muted: #4a4a5a;
+      --border: rgba(255,255,255,0.06);
+      --border-accent: rgba(124,58,237,0.4);
+      --gradient: linear-gradient(135deg, #7c3aed, #06b6d4);
+      --gradient-gold: linear-gradient(135deg, #f59e0b, #ef4444);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg-primary); color: var(--text-primary); overflow-x: hidden; }
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: var(--bg-secondary); }
+    ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 5px; }
+
+    /* PRELOADER */
+    #preloader { position: fixed; inset: 0; background: var(--bg-primary); z-index: 99999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; transition: opacity 0.5s ease; }
+    .loader-logo { font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .loader-bar { width: 200px; height: 3px; background: var(--bg-card); border-radius: 3px; overflow: hidden; }
+    .loader-bar-fill { height: 100%; background: var(--gradient); border-radius: 3px; animation: loadFill 2s ease forwards; }
+    @keyframes loadFill { from { width: 0%; } to { width: 100%; } }
+
+    /* CURSOR GLOW */
+    .cursor-glow { position: fixed; width: 400px; height: 400px; border-radius: 50%; background: radial-gradient(circle, rgba(124,58,237,0.08) 0%, transparent 70%); pointer-events: none; transform: translate(-50%, -50%); z-index: 1; transition: 0.1s ease; }
+
+    /* NAVBAR */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 18px 60px; display: flex; align-items: center; justify-content: space-between; background: rgba(5,5,8,0.85); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); transition: all 0.3s; }
+    nav.scrolled { padding: 14px 60px; box-shadow: 0 4px 40px rgba(124,58,237,0.1); }
+    .nav-logo { font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+    .logo-icon { width: 38px; height: 38px; background: var(--gradient); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+    .logo-text { background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .nav-links { display: flex; align-items: center; gap: 35px; list-style: none; }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; font-size: 14px; font-weight: 500; letter-spacing: 0.3px; transition: color 0.3s; position: relative; }
+    .nav-links a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--gradient); border-radius: 2px; transition: width 0.3s; }
+    .nav-links a:hover { color: var(--text-primary); }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-cta { background: var(--gradient); color: #fff; padding: 10px 24px; border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; transition: all 0.3s; box-shadow: 0 0 20px var(--accent-glow); }
+    .nav-cta:hover { opacity: 0.9; transform: translateY(-1px); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--text-primary); border-radius: 2px; transition: all 0.3s; }
+
+    /* HERO */
+    .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 120px 20px 80px; position: relative; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; overflow: hidden; }
+    .orb { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.4; animation: orbFloat 8s ease-in-out infinite; }
+    .orb1 { width: 500px; height: 500px; background: var(--accent); top: -150px; left: -100px; animation-delay: 0s; }
+    .orb2 { width: 400px; height: 400px; background: var(--accent2); bottom: -100px; right: -100px; animation-delay: 3s; }
+    .orb3 { width: 300px; height: 300px; background: var(--gold); top: 50%; left: 50%; transform: translate(-50%,-50%); animation-delay: 6s; opacity: 0.1; }
+    @keyframes orbFloat { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-30px) scale(1.05); } }
+    .grid-bg { position: absolute; inset: 0; background-image: linear-gradient(rgba(124,58,237,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(124,58,237,0.05) 1px, transparent 1px); background-size: 60px 60px; }
+    .hero-content { position: relative; z-index: 2; max-width: 900px; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(124,58,237,0.15); border: 1px solid var(--border-accent); padding: 8px 18px; border-radius: 50px; font-size: 13px; color: var(--accent-light); margin-bottom: 30px; font-weight: 500; }
+    .badge-dot { width: 6px; height: 6px; background: var(--accent-light); border-radius: 50%; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.5); } }
+    .hero h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(42px, 7vw, 80px); font-weight: 800; line-height: 1.1; margin-bottom: 25px; letter-spacing: -2px; }
+    .hero h1 .gradient-text { background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero h1 .gold-text { background: var(--gradient-gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { font-size: 18px; color: var(--text-secondary); max-width: 600px; margin: 0 auto 40px; line-height: 1.7; }
+    .hero-btns { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+    .btn-gradient { background: var(--gradient); color: #fff; padding: 16px 36px; border-radius: 10px; font-size: 16px; font-weight: 600; text-decoration: none; border: none; cursor: pointer; transition: all 0.3s; box-shadow: 0 0 30px var(--accent-glow); display: inline-flex; align-items: center; gap: 8px; }
+    .btn-gradient:hover { transform: translateY(-3px); box-shadow: 0 10px 40px var(--accent-glow); }
+    .btn-outline { background: transparent; color: var(--text-primary); padding: 16px 36px; border-radius: 10px; font-size: 16px; font-weight: 600; text-decoration: none; border: 1px solid var(--border-accent); cursor: pointer; transition: all 0.3s; display: inline-flex; align-items: center; gap: 8px; }
+    .btn-outline:hover { background: rgba(124,58,237,0.1); border-color: var(--accent-light); transform: translateY(-3px); }
+    .hero-stats { display: flex; justify-content: center; gap: 60px; margin-top: 70px; padding-top: 40px; border-top: 1px solid var(--border); flex-wrap: wrap; }
+    .stat-item { text-align: center; }
+    .stat-num { font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .stat-label { font-size: 13px; color: var(--text-muted); margin-top: 5px; letter-spacing: 1px; text-transform: uppercase; }
+
+    /* SECTIONS */
+    section { padding: 100px 60px; position: relative; }
+    .section-tag { display: inline-flex; align-items: center; gap: 8px; color: var(--accent-light); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 16px; }
+    .section-tag::before { content: ''; width: 24px; height: 2px; background: var(--gradient); border-radius: 2px; }
+    .section-title { font-family: 'Space Grotesk', sans-serif; font-size: clamp(30px, 4vw, 48px); font-weight: 700; margin-bottom: 20px; letter-spacing: -1px; line-height: 1.15; }
+    .section-subtitle { font-size: 16px; color: var(--text-secondary); max-width: 550px; line-height: 1.7; }
+    .section-header { margin-bottom: 60px; }
+
+    /* SERVICES */
+    #services { background: var(--bg-secondary); }
+    .services-tabs { display: flex; gap: 10px; margin-bottom: 50px; flex-wrap: wrap; }
+    .tab-btn { padding: 12px 28px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg-card); color: var(--text-secondary); font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.3s; display: flex; align-items: center; gap: 8px; }
+    .tab-btn.active, .tab-btn:hover { background: var(--gradient); color: #fff; border-color: transparent; box-shadow: 0 0 20px var(--accent-glow); }
+    .service-section { display: none; animation: fadeUp 0.4s ease; }
+    .service-section.active { display: block; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    .service-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 50px; }
+    .service-intro-img { height: 280px; background: var(--bg-card); border-radius: 20px; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 100px; position: relative; overflow: hidden; }
+    .service-intro-img::before { content: ''; position: absolute; inset: 0; background: var(--gradient); opacity: 0.05; }
+    .service-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 20px; }
+    .service-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; padding: 30px; transition: all 0.3s; position: relative; overflow: hidden; cursor: pointer; }
+    .service-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--gradient); transform: scaleX(0); transition: transform 0.3s; }
+    .service-card:hover { border-color: var(--border-accent); background: var(--bg-card-hover); transform: translateY(-5px); box-shadow: 0 20px 50px rgba(124,58,237,0.15); }
+    .service-card:hover::before { transform: scaleX(1); }
+    .card-icon { width: 56px; height: 56px; background: rgba(124,58,237,0.15); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 24px; margin-bottom: 20px; border: 1px solid rgba(124,58,237,0.2); }
+    .card-name { font-size: 17px; font-weight: 700; margin-bottom: 10px; }
+    .card-desc { font-size: 13px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px; }
+    .card-price { display: flex; align-items: center; justify-content: space-between; }
+    .price-tag { font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .price-period { font-size: 12px; color: var(--text-muted); }
+    .order-btn { background: var(--gradient); color: #fff; border: none; padding: 10px 20px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.3s; }
+    .order-btn:hover { opacity: 0.85; transform: scale(1.03); }
+    .badge-popular { position: absolute; top: 16px; right: 16px; background: var(--gradient-gold); color: #fff; font-size: 10px; font-weight: 700; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+    /* PORTFOLIO */
+    #portfolio { background: var(--bg-primary); }
+    .portfolio-upload-section { background: var(--bg-card); border: 2px dashed var(--border-accent); border-radius: 20px; padding: 50px; text-align: center; margin-bottom: 50px; cursor: pointer; transition: all 0.3s; }
+    .portfolio-upload-section:hover { background: rgba(124,58,237,0.05); border-color: var(--accent-light); }
+    .upload-icon { font-size: 50px; margin-bottom: 15px; }
+    .upload-title { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+    .upload-sub { font-size: 14px; color: var(--text-muted); margin-bottom: 20px; }
+    .upload-input { display: none; }
+    .upload-types { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 15px; }
+    .type-badge { background: rgba(124,58,237,0.1); border: 1px solid var(--border-accent); color: var(--accent-light); font-size: 12px; padding: 5px 14px; border-radius: 20px; font-weight: 600; }
+    .portfolio-filter { display: flex; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; }
+    .filter-btn { padding: 9px 22px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: var(--text-secondary); font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.3s; }
+    .filter-btn.active, .filter-btn:hover { background: var(--gradient); color: #fff; border-color: transparent; }
+    .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+    .portfolio-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; transition: all 0.3s; position: relative; }
+    .portfolio-item:hover { transform: translateY(-5px); box-shadow: 0 20px 50px rgba(124,58,237,0.2); border-color: var(--border-accent); }
+    .portfolio-thumb { height: 220px; overflow: hidden; position: relative; }
+    .portfolio-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+    .portfolio-item:hover .portfolio-thumb img { transform: scale(1.08); }
+    .portfolio-thumb video { width: 100%; height: 100%; object-fit: cover; }
+    .portfolio-overlay { position: absolute; inset: 0; background: rgba(124,58,237,0.7); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s; gap: 12px; }
+    .portfolio-item:hover .portfolio-overlay { opacity: 1; }
+    .overlay-btn { background: #fff; color: var(--accent); border: none; padding: 10px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 13px; transition: transform 0.2s; }
+    .overlay-btn:hover { transform: scale(1.05); }
+    .delete-btn { background: #ef4444; color: #fff; }
+    .portfolio-info { padding: 18px; }
+    .portfolio-item-title { font-size: 15px; font-weight: 700; margin-bottom: 5px; }
+    .portfolio-item-cat { font-size: 12px; color: var(--accent-light); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+    .media-type-badge { position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.7); color: #fff; font-size: 11px; padding: 4px 10px; border-radius: 20px; font-weight: 600; backdrop-filter: blur(10px); }
+    .empty-portfolio { grid-column: 1/-1; text-align: center; padding: 60px; color: var(--text-muted); }
+
+    /* FAQ */
+    #faq { background: var(--bg-secondary); }
+    .faq-list { display: flex; flex-direction: column; gap: 15px; max-width: 800px; margin: 0 auto; }
+    .faq-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; transition: border-color 0.3s; }
+    .faq-item:hover { border-color: var(--border-accent); }
+    .faq-question { padding: 22px 25px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-size: 15px; font-weight: 600; gap: 15px; }
+    .faq-icon { font-size: 20px; transition: transform 0.3s; flex-shrink: 0; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s; }
+    .faq-item.open .faq-answer { max-height: 200px; }
+    .faq-answer-inner { padding: 0 25px 22px; font-size: 14px; color: var(--text-secondary); line-height: 1.7; }
+
+    /* WHY US */
+    #why { background: var(--bg-primary); }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 25px; }
+    .why-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; padding: 35px 28px; transition: all 0.3s; text-align: center; }
+    .why-card:hover { border-color: var(--border-accent); transform: translateY(-5px); box-shadow: 0 15px 40px rgba(124,58,237,0.12); }
+    .why-icon { font-size: 44px; margin-bottom: 20px; }
+    .why-title { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+    .why-desc { font-size: 14px; color: var(--text-secondary); line-height: 1.6; }
+
+    /* TESTIMONIALS */
+    #testimonials { background: var(--bg-secondary); }
+    .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 25px; }
+    .testimonial-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; padding: 30px; transition: all 0.3s; }
+    .testimonial-card:hover { border-color: var(--border-accent); transform: translateY(-4px); }
+    .quote-icon { font-size: 36px; margin-bottom: 15px; }
+    .testimonial-text { font-size: 15px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 25px; font-style: italic; }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .author-avatar { width: 46px; height: 46px; border-radius: 50%; background: var(--gradient); display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; color: #fff; flex-shrink: 0; }
+    .author-name { font-size: 15px; font-weight: 700; }
+    .author-role { font-size: 12px; color: var(--text-muted); }
+    .stars { color: var(--gold); font-size: 13px; margin-top: 4px; }
+
+    /* CONTACT */
+    #contact { background: var(--bg-primary); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+    .contact-item { display: flex; align-items: flex-start; gap: 18px; margin-bottom: 30px; }
+    .contact-icon { width: 50px; height: 50px; background: rgba(124,58,237,0.1); border: 1px solid var(--border-accent); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+    .contact-item-title { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .contact-item-val { font-size: 14px; color: var(--text-secondary); }
+    .contact-form { background: var(--bg-card); border: 1px solid var(--border); border-radius: 20px; padding: 40px; }
+    .form-group { margin-bottom: 20px; }
+    .form-label { font-size: 13px; font-weight: 600; color: var(--text-secondary); margin-bottom: 8px; display: block; letter-spacing: 0.3px; }
+    .form-input, .form-textarea, .form-select { width: 100%; background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 10px; padding: 13px 16px; color: var(--text-primary); font-size: 14px; font-family: 'Inter', sans-serif; transition: border-color 0.3s; outline: none; }
+    .form-input:focus, .form-textarea:focus, .form-select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-glow); }
+    .form-textarea { height: 100px; resize: vertical; }
+    .form-select option { background: var(--bg-card); }
+    .form-submit { width: 100%; background: var(--gradient); color: #fff; border: none; padding: 15px; border-radius: 10px; font-size: 16px; font-weight: 700; cursor: pointer; transition: all 0.3s; box-shadow: 0 0 20px var(--accent-glow); }
+    .form-submit:hover { opacity: 0.9; transform: translateY(-2px); }
+
+    /* MODAL */
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 9000; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(10px); }
+    .modal-overlay.active { display: flex; }
+    .modal-box { background: var(--bg-card); border: 1px solid var(--border-accent); border-radius: 20px; padding: 40px; width: 100%; max-width: 540px; position: relative; animation: modalIn 0.3s ease; max-height: 90vh; overflow-y: auto; }
+    @keyframes modalIn { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }
+    .modal-close { position: absolute; top: 20px; right: 20px; background: none; border: none; color: var(--text-muted); font-size: 24px; cursor: pointer; transition: color 0.2s; }
+    .modal-close:hover { color: var(--text-primary); }
+    .modal-title { font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; margin-bottom: 8px; }
+    .modal-subtitle { font-size: 14px; color: var(--text-muted); margin-bottom: 30px; }
+    .selected-service-info { background: rgba(124,58,237,0.1); border: 1px solid var(--border-accent); border-radius: 12px; padding: 18px; margin-bottom: 25px; display: flex; align-items: center; gap: 15px; }
+    .selected-service-icon { font-size: 30px; }
+    .selected-service-name { font-weight: 700; font-size: 16px; }
+    .selected-service-price { font-size: 13px; color: var(--accent-light); }
+
+    /* FOOTER */
+    footer { background: var(--bg-primary); border-top: 1px solid var(--border); padding: 80px 60px 30px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 50px; margin-bottom: 60px; }
+    .footer-brand-logo { font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; display: flex; align-items: center; gap: 10px; margin-bottom: 18px; text-decoration: none; }
+    .footer-desc { font-size: 14px; color: var(--text-muted); line-height: 1.7; margin-bottom: 25px; max-width: 280px; }
+    .social-row { display: flex; gap: 12px; }
+    .social-link { width: 40px; height: 40px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; text-decoration: none; transition: all 0.3s; }
+    .social-link:hover { border-color: var(--accent); background: rgba(124,58,237,0.1); transform: translateY(-3px); }
+    .footer-col-title { font-size: 14px; font-weight: 700; margin-bottom: 20px; letter-spacing: 0.5px; }
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: 12px; }
+    .footer-links a { font-size: 14px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--accent-light); }
+    .footer-bottom { border-top: 1px solid var(--border); padding-top: 25px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
+    .footer-bottom p { font-size: 13px; color: var(--text-muted); }
+    .footer-badge { background: rgba(124,58,237,0.1); border: 1px solid var(--border-accent); color: var(--accent-light); font-size: 12px; padding: 6px 16px; border-radius: 20px; font-weight: 600; }
+    .seo-footer-text { background: var(--bg-secondary); padding: 25px 60px; border-top: 1px solid var(--border); }
+    .seo-footer-text p { font-size: 12px; color: var(--text-muted); line-height: 1.8; text-align: center; max-width: 900px; margin: 0 auto; }
+
+    /* AI CHATBOT */
+    .chat-trigger { position: fixed; bottom: 30px; right: 30px; width: 62px; height: 62px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; cursor: pointer; z-index: 8000; box-shadow: 0 5px 30px var(--accent-glow); border: none; transition: all 0.3s; animation: chatBounce 3s ease-in-out infinite; }
+    @keyframes chatBounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    .chat-trigger:hover { animation: none; transform: scale(1.1); }
+    .chat-notification { position: absolute; top: -2px; right: -2px; width: 18px; height: 18px; background: #ef4444; border-radius: 50%; border: 2px solid var(--bg-primary); font-size: 10px; font-weight: 700; color: #fff; display: flex; align-items: center; justify-content: center; }
+    .chat-window { position: fixed; bottom: 110px; right: 30px; width: 370px; background: var(--bg-card); border: 1px solid var(--border-accent); border-radius: 20px; z-index: 8000; box-shadow: 0 20px 60px rgba(0,0,0,0.5); display: none; flex-direction: column; overflow: hidden; animation: chatIn 0.3s ease; }
+    .chat-window.active { display: flex; }
+    @keyframes chatIn { from { opacity: 0; transform: translateY(20px) scale(0.95); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    .chat-header { background: var(--gradient); padding: 20px; display: flex; align-items: center; gap: 12px; }
+    .chat-avatar { width: 42px; height: 42px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+    .chat-name { font-size: 15px; font-weight: 700; color: #fff; }
+    .chat-status { font-size: 12px; color: rgba(255,255,255,0.8); display: flex; align-items: center; gap: 5px; }
+    .status-dot { width: 7px; height: 7px; background: #4ade80; border-radius: 50%; }
+    .chat-close { margin-left: auto; background: none; border: none; color: rgba(255,255,255,0.8); font-size: 20px; cursor: pointer; }
+    .chat-messages { padding: 20px; height: 320px; overflow-y: auto; display: flex; flex-direction: column; gap: 15px; background: var(--bg-secondary); }
+    .chat-messages::-webkit-scrollbar { width: 3px; }
+    .chat-messages::-webkit-scrollbar-thumb { background: var(--accent); }
+    .msg { display: flex; gap: 10px; align-items: flex-start; animation: msgIn 0.3s ease; }
+    @keyframes msgIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .msg.user { flex-direction: row-reverse; }
+    .msg-avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--gradient); display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; }
+    .msg.user .msg-avatar { background: rgba(124,58,237,0.3); }
+    .msg-bubble { background: var(--bg-card); border: 1px solid var(--border); padding: 12px 16px; border-radius: 14px; border-top-left-radius: 4px; max-width: 75%; font-size: 13px; line-height: 1.6; color: var(--text-primary); }
+    .msg.user .msg-bubble { background: rgba(124,58,237,0.2); border-color: var(--border-accent); border-top-right-radius: 4px; border-top-left-radius: 14px; }
+    .typing-indicator { display: flex; gap: 4px; align-items: center; padding: 5px; }
+    .typing-dot { width: 7px; height: 7px; background: var(--accent-light); border-radius: 50%; animation: typingBounce 1.2s infinite; }
+    .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+    .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes typingBounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    .chat-quick-replies { padding: 12px 20px; display: flex; gap: 8px; flex-wrap: wrap; background: var(--bg-secondary); border-top: 1px solid var(--border); }
+    .quick-btn { background: rgba(124,58,237,0.1); border: 1px solid var(--border-accent); color: var(--accent-light); font-size: 11px; padding: 6px 12px; border-radius: 20px; cursor: pointer; transition: all 0.2s; font-weight: 600; }
+    .quick-btn:hover { background: rgba(124,58,237,0.25); }
+    .chat-input-area { padding: 15px 20px; display: flex; gap: 10px; background: var(--bg-card); border-top: 1px solid var(--border); }
+    .chat-input { flex: 1; background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 10px; padding: 11px 15px; color: var(--text-primary); font-size: 13px; outline: none; font-family: 'Inter', sans-serif; transition: border-color 0.2s; }
+    .chat-input:focus { border-color: var(--accent); }
+    .chat-send { width: 42px; height: 42px; background: var(--gradient); border: none; border-radius: 10px; color: #fff; font-size: 18px; cursor: pointer; flex-shrink: 0; }
+
+    /* TOAST */
+    .toast-container { position: fixed; top: 100px; right: 20px; z-index: 9999; display: flex; flex-direction: column; gap: 10px; }
+    .toast { background: var(--bg-card); border: 1px solid var(--border-accent); padding: 16px 22px; border-radius: 12px; font-size: 14px; font-weight: 500; min-width: 280px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); display: flex; align-items: center; gap: 10px; transform: translateX(120%); transition: transform 0.4s ease; }
+    .toast.show { transform: translateX(0); }
+    .toast.success { border-color: rgba(74,222,128,0.4); }
+    .toast.error { border-color: rgba(239,68,68,0.4); }
+
+    /* LIGHTBOX */
+    .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.95); z-index: 10000; align-items: center; justify-content: center; flex-direction: column; gap: 20px; padding: 20px; }
+    .lightbox.active { display: flex; }
+    .lightbox-img { max-width: 90vw; max-height: 80vh; border-radius: 12px; object-fit: contain; }
+    .lightbox-video { max-width: 90vw; max-height: 80vh; border-radius: 12px; }
+    .lightbox-close { position: absolute; top: 20px; right: 20px; background: rgba(255,255,255,0.1); border: none; color: #fff; width: 50px; height: 50px; border-radius: 50%; font-size: 22px; cursor: pointer; }
+    .lightbox-close:hover { background: rgba(255,255,255,0.2); }
+
+    /* MOBILE MENU */
+    .mobile-menu { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--bg-primary); z-index: 999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 30px; transform: translateX(-100%); transition: transform 0.3s; }
+    .mobile-menu.open { transform: translateX(0); }
+    .mobile-menu a { font-size: 22px; font-weight: 700; color: var(--text-primary); text-decoration: none; transition: color 0.2s; }
+    .mobile-menu a:hover { color: var(--accent-light); }
+    .mobile-menu-close { position: absolute; top: 20px; right: 20px; background: none; border: none; color: var(--text-primary); font-size: 28px; cursor: pointer; }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      nav { padding: 16px 30px; } nav.scrolled { padding: 12px 30px; }
+      section { padding: 80px 30px; } footer { padding: 60px 30px 25px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .service-intro { grid-template-columns: 1fr; }
+      .seo-footer-text { padding: 20px 30px; }
+    }
+    @media (max-width: 768px) {
+      nav { padding: 14px 20px; } nav.scrolled { padding: 10px 20px; }
+      .nav-links, .nav-cta { display: none; } .hamburger { display: flex; }
+      section { padding: 60px 20px; } footer { padding: 50px 20px 20px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero-stats { gap: 30px; } .chat-window { width: calc(100vw - 30px); right: 15px; }
+      .seo-footer-text { padding: 20px; }
+    }
+  </style>
+</head>
+
+<body itemscope itemtype="https://schema.org/WebPage">
+
+<!-- GTM NOSCRIPT -->
+<noscript>
+  <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+
+<!-- PRELOADER -->
+<div id="preloader" role="status" aria-label="Loading Pixel Peak Agency">
+  <div class="loader-logo">⚡ Pixel Peak Agency</div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  <p style="font-size:13px; color:var(--text-muted);">Loading Premium Experience...</p>
+</div>
+
+<!-- CURSOR GLOW -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- MOBILE MENU -->
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
+  <button class="mobile-menu-close" onclick="closeMobileMenu()" aria-label="Close Menu">✕</button>
+  <a href="#home" onclick="closeMobileMenu()">Home</a>
+  <a href="#services" onclick="closeMobileMenu()">Services</a>
+  <a href="#portfolio" onclick="closeMobileMenu()">Portfolio</a>
+  <a href="#faq" onclick="closeMobileMenu()">FAQ</a>
+  <a href="#testimonials" onclick="closeMobileMenu()">Reviews</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+  <a href="#contact" class="btn-gradient" onclick="closeMobileMenu()">Get Started</a>
+</nav>
+
+<!-- NAVBAR -->
+<header>
+  <nav id="navbar" role="navigation" aria-label="Main Navigation">
+    <a href="#home" class="nav-logo" aria-label="Pixel Peak Agency Home">
+      <div class="logo-icon" aria-hidden="true">⚡</div>
+      <span class="logo-text">Pixel Peak Agency</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta" aria-label="Get Started with Pixel Peak Agency">🚀 Get Started</a>
+    <button class="hamburger" onclick="openMobileMenu()" aria-label="Open Mobile Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<main>
+  <section class="hero" id="home" aria-label="Hero Section" itemscope itemtype="https://schema.org/WPHeader">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grid-bg"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        Premium Digital Agency · Since 2024
+      </div>
+      <h1>
+        We Build<br/>
+        <span class="gradient-text">Digital Experiences</span><br/>
+        That <span class="gold-text">Convert</span>
+      </h1>
+      <p>Premium websites, video editing & graphic design — crafted for brands that demand excellence. Trusted by 150+ clients worldwide.</p>
+      <div class="hero-btns">
+        <a href="#services" class="btn-gradient" aria-label="Explore Our Services">🛍️ Explore Services</a>
+        <a href="#portfolio" class="btn-outline" aria-label="View Our Portfolio">🎨 View Portfolio</a>
+      </div>
+      <div class="hero-stats" role="list" aria-label="Agency Statistics">
+        <div class="stat-item" role="listitem">
+          <div class="stat-num" id="stat1">0+</div>
+          <div class="stat-label">Projects Done</div>
+        </div>
+        <div class="stat-item" role="listitem">
+          <div class="stat-num" id="stat2">0+</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-item" role="listitem">
+          <div class="stat-num" id="stat3">0+</div>
+          <div class="stat-label">Countries Served</div>
+        </div>
+        <div class="stat-item" role="listitem">
+          <div class="stat-num" id="stat4">0%</div>
+          <div class="stat-label">Satisfaction Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-label="Our Services" itemscope itemtype="https://schema.org/Service">
+    <div class="section-header">
+      <div class="section-tag">Our Services</div>
+      <h2 class="section-title">Premium Services,<br/><span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Affordable Prices</span></h2>
+      <p class="section-subtitle">From stunning websites to viral-worthy videos and eye-catching graphics — we deliver excellence at every price point.</p>
+    </div>
+    <div class="services-tabs" role="tablist" aria-label="Service Categories">
+      <button class="tab-btn active" onclick="showService('web', this)" role="tab" aria-selected="true" aria-controls="svc-web">🌐 Web Development</button>
+      <button class="tab-btn" onclick="showService('video', this)" role="tab" aria-selected="false" aria-controls="svc-video">🎬 Video Editing</button>
+      <button class="tab-btn" onclick="showService('graphics', this)" role="tab" aria-selected="false" aria-controls="svc-graphics">🎨 Graphics Designing</button>
+    </div>
+
+    <!-- WEB DEV -->
+    <div class="service-section active" id="svc-web" role="tabpanel">
+      <div class="service-intro">
+        <div>
+          <div class="section-tag">Web Development</div>
+          <h3 style="font-size:32px;font-weight:700;margin-bottom:15px;line-height:1.2;">Powerful Websites<br/>Built to Grow</h3>
+          <p style="color:var(--text-secondary);line-height:1.7;margin-bottom:20px;">Fast, responsive, and visually stunning websites that drive real business results.</p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Mobile Responsive Design</li>
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> SEO Optimized from Day 1</li>
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Fast Loading & Secure (SSL)</li>
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Free Revision Included</li>
+          </ul>
+        </div>
+        <div class="service-intro-img" role="img" aria-label="Web Development Services">🌐</div>
+      </div>
+      <div class="service-cards">
+        <article class="service-card" onclick="openOrder('E-Commerce Website','$50','🛒')" itemscope itemtype="https://schema.org/Service">
+          <span class="badge-popular">🔥 Popular</span>
+          <div class="card-icon" aria-hidden="true">🛒</div>
+          <h3 class="card-name" itemprop="name">E-Commerce Website</h3>
+          <p class="card-desc" itemprop="description">Full-featured online store with product listings, shopping cart, payment integration, admin panel, and more.</p>
+          <div class="card-price">
+            <div><div class="price-tag" itemprop="offers" itemscope itemtype="https://schema.org/Offer"><span itemprop="price" content="50">$50</span><meta itemprop="priceCurrency" content="USD"/></div><div class="price-period">per project</div></div>
+            <button class="order-btn" aria-label="Order E-Commerce Website for $50">Order Now →</button>
+          </div>
+        </article>
+        <article class="service-card" onclick="openOrder('Food Delivery Website','$50','🍕')" itemscope itemtype="https://schema.org/Service">
+          <div class="card-icon" aria-hidden="true">🍕</div>
+          <h3 class="card-name" itemprop="name">Food Delivery Website</h3>
+          <p class="card-desc" itemprop="description">Restaurant & food delivery platform with menu management, order tracking, and delivery system built-in.</p>
+          <div class="card-price">
+            <div><div class="price-tag">$50</div><div class="price-period">per project</div></div>
+            <button class="order-btn" aria-label="Order Food Delivery Website for $50">Order Now →</button>
+          </div>
+        </article>
+        <article class="service-card" onclick="openOrder('Business Website','$50','💼')" itemscope itemtype="https://schema.org/Service">
+          <div class="card-icon" aria-hidden="true">💼</div>
+          <h3 class="card-name" itemprop="name">Business Website</h3>
+          <p class="card-desc" itemprop="description">Professional business website to establish your online presence with services, contact forms, and brand identity.</p>
+          <div class="card-price">
+            <div><div class="price-tag">$50</div><div class="price-period">per project</div></div>
+            <button class="order-btn" aria-label="Order Business Website for $50">Order Now →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- VIDEO EDITING -->
+    <div class="service-section" id="svc-video" role="tabpanel">
+      <div class="service-intro">
+        <div>
+          <div class="section-tag">Video Editing</div>
+          <h3 style="font-size:32px;font-weight:700;margin-bottom:15px;line-height:1.2;">Cinematic Edits<br/>That Stop the Scroll</h3>
+          <p style="color:var(--text-secondary);line-height:1.7;margin-bottom:20px;">Short reels to long YouTube content — edits that engage, retain, and convert.</p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Color Grading & Correction</li>
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Motion Graphics & Effects</li>
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Captions & Subtitles</li>
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Background Music & SFX</li>
+          </ul>
+        </div>
+        <div class="service-intro-img" role="img" aria-label="Video Editing Services">🎬</div>
+      </div>
+      <div class="service-cards">
+        <article class="service-card" onclick="openOrder('Social Media Video Editing','$15','📱')" itemscope itemtype="https://schema.org/Service">
+          <span class="badge-popular">⚡ Best Value</span>
+          <div class="card-icon" aria-hidden="true">📱</div>
+          <h3 class="card-name" itemprop="name">Social Media Video Editing</h3>
+          <p class="card-desc" itemprop="description">Reels, TikToks, Shorts — snappy vertical edits optimized for maximum views and engagement on all platforms.</p>
+          <div class="card-price">
+            <div><div class="price-tag">$15</div><div class="price-period">per video</div></div>
+            <button class="order-btn" aria-label="Order Social Media Video Editing for $15">Order Now →</button>
+          </div>
+        </article>
+        <article class="service-card" onclick="openOrder('YouTube Vlog Editing','$60','▶️')" itemscope itemtype="https://schema.org/Service">
+          <div class="card-icon" aria-hidden="true">▶️</div>
+          <h3 class="card-name" itemprop="name">YouTube Vlog Editing</h3>
+          <p class="card-desc" itemprop="description">Full long-form YouTube video editing with storytelling, transitions, color grading, lower thirds for maximum retention.</p>
+          <div class="card-price">
+            <div><div class="price-tag">$60</div><div class="price-period">per video</div></div>
+            <button class="order-btn" aria-label="Order YouTube Vlog Editing for $60">Order Now →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- GRAPHICS -->
+    <div class="service-section" id="svc-graphics" role="tabpanel">
+      <div class="service-intro">
+        <div>
+          <div class="section-tag">Graphics Designing</div>
+          <h3 style="font-size:32px;font-weight:700;margin-bottom:15px;line-height:1.2;">Designs That<br/>Make You Stand Out</h3>
+          <p style="color:var(--text-secondary);line-height:1.7;margin-bottom:20px;">Creative, modern, on-brand visuals that communicate your message instantly.</p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Unlimited Revisions</li>
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Source Files Included</li>
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Print & Digital Ready</li>
+            <li style="font-size:14px;color:var(--text-secondary);display:flex;align-items:center;gap:10px;"><span style="color:#4ade80">✓</span> Fast 24–48hr Delivery</li>
+          </ul>
+        </div>
+        <div class="service-intro-img" role="img" aria-label="Graphic Design Services">🎨</div>
+      </div>
+      <div class="service-cards">
+        <article class="service-card" onclick="openOrder('Logo Design','$15','✏️')" itemscope itemtype="https://schema.org/Service">
+          <span class="badge-popular">⭐ Top Pick</span>
+          <div class="card-icon" aria-hidden="true">✏️</div>
+          <h3 class="card-name" itemprop="name">Logo Design</h3>
+          <p class="card-desc" itemprop="description">Unique, professional logo that captures your brand identity. Delivered in all formats (PNG, SVG, PDF).</p>
+          <div class="card-price">
+            <div><div class="price-tag">$15</div><div class="price-period">per logo</div></div>
+            <button class="order-btn" aria-label="Order Logo Design for $15">Order Now →</button>
+          </div>
+        </article>
+        <article class="service-card" onclick="openOrder('Business Card Design','$10','💳')" itemscope itemtype="https://schema.org/Service">
+          <div class="card-icon" aria-hidden="true">💳</div>
+          <h3 class="card-name" itemprop="name">Business Card Design</h3>
+          <p class="card-desc" itemprop="description">Premium front & back business card design that makes a lasting first impression at every meeting.</p>
+          <div class="card-price">
+            <div><div class="price-tag">$10</div><div class="price-period">per design</div></div>
+            <button class="order-btn" aria-label="Order Business Card Design for $10">Order Now →</button>
+          </div>
+        </article>
+        <article class="service-card" onclick="openOrder('Thumbnail Design','$20','🖼️')" itemscope itemtype="https://schema.org/Service">
+          <div class="card-icon" aria-hidden="true">🖼️</div>
+          <h3 class="card-name" itemprop="name">Thumbnail Design</h3>
+          <p class="card-desc" itemprop="description">Click-worthy YouTube thumbnails designed with contrast, emotion, and text that drives maximum CTR.</p>
+          <div class="card-price">
+            <div><div class="price-tag">$20</div><div class="price-period">per thumbnail</div></div>
+            <button class="order-btn" aria-label="Order Thumbnail Design for $20">Order Now →</button>
+          </div>
+        </article>
+        <article class="service-card" onclick="openOrder('Social Media Posts & Ads Design','$40','📣')" itemscope itemtype="https://schema.org/Service">
+          <span class="badge-popular">🔥 Hot</span>
+          <div class="card-icon" aria-hidden="true">📣</div>
+          <h3 class="card-name" itemprop="name">Social Media Posts & Ads Design</h3>
+          <p class="card-desc" itemprop="description">Complete social media graphic pack — posts, stories, ads — all branded and optimized for every platform.</p>
+          <div class="card-price">
+            <div><div class="price-tag">$40</div><div class="price-period">per pack</div></div>
+            <button class="order-btn" aria-label="Order Social Media Design Pack for $40">Order Now →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" aria-label="Our Portfolio">
+    <div class="section-header">
+      <div class="section-tag">Our Work</div>
+      <h2 class="section-title">Portfolio</h2>
+      <p class="section-subtitle">A showcase of our best work. Click any item to view full size.</p>
+    </div>
+    <div class="portfolio-upload-section" onclick="document.getElementById('portfolioUpload').click()" role="button" tabindex="0" aria-label="Upload Portfolio Media">
+      <div class="upload-icon" aria-hidden="true">☁️</div>
+      <div class="upload-title">Upload Portfolio Media</div>
+      <div class="upload-sub">Add images (JPG, PNG, screenshots) or videos to your portfolio</div>
+      <button class="btn-gradient" style="pointer-events:none;" aria-hidden="true">📂 Choose Files</button>
+      <div class="upload-types" aria-label="Accepted file types">
+        <span class="type-badge">JPG</span>
+        <span class="type-badge">PNG</span>
+        <span class="type-badge">MP4</span>
+        <span class="type-badge">WebM</span>
+        <span class="type-badge">Long Screenshots</span>
+      </div>
+      <input type="file" id="portfolioUpload" class="upload-input" multiple accept="image/*,video/*" onchange="handlePortfolioUpload(event)" aria-label="Upload portfolio files"/>
+    </div>
+    <div class="portfolio-filter" role="group" aria-label="Filter Portfolio">
+      <button class="filter-btn active" onclick="filterPortfolio('all', this)">All</button>
+      <button class="filter-btn" onclick="filterPortfolio('web', this)">🌐 Web</button>
+      <button class="filter-btn" onclick="filterPortfolio('video', this)">🎬 Video</button>
+      <button class="filter-btn" onclick="filterPortfolio('graphics', this)">🎨 Graphics</button>
+      <button class="filter-btn" onclick="filterPortfolio('uploaded', this)">📁 Uploaded</button>
+    </div>
+    <div class="portfolio-grid" id="portfolioGrid" role="list" aria-label="Portfolio Items"></div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-label="Frequently Asked Questions" itemscope itemtype="https://schema.org/FAQPage">
+    <div class="section-header" style="text-align:center;">
+      <div class="section-tag" style="justify-content:center;">FAQ</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle" style="margin:0 auto;">Everything you need to know about Pixel Peak Agency.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+          <span itemprop="name">How much does a website cost at Pixel Peak Agency?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </div>
+        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <div class="faq-answer-inner" itemprop="text">Our website development services start at just <strong>$50 per project</strong>. This includes e-commerce websites, food delivery websites, and business websites — all fully responsive, SEO optimized, and delivered with complete source code.</div>
+        </div>
+      </div>
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+          <span itemprop="name">How long does it take to complete a project?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </div>
+        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <div class="faq-answer-inner" itemprop="text">Websites: <strong>5–10 business days</strong> | Social Media Videos: <strong>1–2 days</strong> | YouTube Vlog Editing: <strong>2–4 days</strong> | Logo Design: <strong>1–2 days</strong> | Business Card: <strong>24 hours</strong> | Thumbnail: <strong>24 hours</strong> | Social Media Pack: <strong>2–3 days</strong>.</div>
+        </div>
+      </div>
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+          <span itemprop="name">Do you offer free revisions?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </div>
+        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <div class="faq-answer-inner" itemprop="text">Yes! <strong>All our services include FREE revisions</strong> until you are 100% satisfied. We never close a project until you love the final result. Your satisfaction is our guarantee.</div>
+        </div>
+      </div>
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+          <span itemprop="name">What payment methods do you accept?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </div>
+        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <div class="faq-answer-inner" itemprop="text">We accept <strong>PayPal, Credit/Debit Cards, Bank Transfer, and Cryptocurrency (USDT/BTC)</strong>. Payment is 50% upfront and 50% upon delivery. All transactions are 100% safe and secure.</div>
+        </div>
+      </div>
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+          <span itemprop="name">Do you work with clients worldwide?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </div>
+        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <div class="faq-answer-inner" itemprop="text">Absolutely! We serve clients from <strong>12+ countries</strong> worldwide. We communicate via WhatsApp, Email, and Zoom. Language is no barrier — we are fluent in English.</div>
+        </div>
+      </div>
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+          <span itemprop="name">What is your refund policy?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </div>
+        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <div class="faq-answer-inner" itemprop="text">If we fail to deliver your project as promised or you remain unsatisfied after all revisions, we offer a <strong>full refund</strong>. Your investment is 100% protected with us.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why" aria-label="Why Choose Pixel Peak Agency">
+    <div class="section-header">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-title">The Pixel Peak<br/><span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Difference</span></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon" aria-hidden="true">⚡</div><h3 class="why-title">Lightning Fast Delivery</h3><p class="why-desc">We respect your deadlines. Projects delivered on time, every time — without compromising quality.</p></div>
+      <div class="why-card"><div class="why-icon" aria-hidden="true">💎</div><h3 class="why-title">Premium Quality</h3><p class="why-desc">Every pixel matters to us. We obsess over details so your brand looks absolutely world-class.</p></div>
+      <div class="why-card"><div class="why-icon" aria-hidden="true">💰</div><h3 class="why-title">Affordable Pricing</h3><p class="why-desc">Agency-quality work at freelancer prices. Maximum value for every dollar you invest with us.</p></div>
+      <div class="why-card"><div class="why-icon" aria-hidden="true">🔁</div><h3 class="why-title">Free Revisions</h3><p class="why-desc">Your satisfaction is guaranteed. We revise until you love it — no questions asked.</p></div>
+      <div class="why-card"><div class="why-icon" aria-hidden="true">🌍</div><h3 class="why-title">Global Clients</h3><p class="why-desc">We've served clients from 12+ countries with consistent 5-star results and happy testimonials.</p></div>
+      <div class="why-card"><div class="why-icon" aria-hidden="true">🛡️</div><h3 class="why-title">100% Satisfaction</h3><p class="why-desc">We don't close a project until you're completely satisfied. Your success is our success.</p></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" aria-label="Client Testimonials" itemscope itemtype="https://schema.org/ItemList">
+    <div class="section-header">
+      <div class="section-tag">Client Reviews</div>
+      <h2 class="section-title">What Our Clients Say</h2>
+    </div>
+    <div class="testimonial-grid">
+      <article class="testimonial-card" itemscope itemtype="https://schema.org/Review">
+        <div class="quote-icon" aria-hidden="true">❝</div>
+        <p class="testimonial-text" itemprop="reviewBody">"Pixel Peak built my e-commerce store in record time. The design is stunning and my sales tripled within the first month!"</p>
+        <div class="testimonial-author" itemscope itemprop="author" itemtype="https://schema.org/Person">
+          <div class="author-avatar" aria-hidden="true">A</div>
+          <div>
+            <div class="author-name" itemprop="name">Ahmed Al-Rashid</div>
+            <div class="author-role">E-Commerce Owner, Dubai</div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card" itemscope itemtype="https://schema.org/Review">
+        <div class="quote-icon" aria-hidden="true">❝</div>
+        <p class="testimonial-text" itemprop="reviewBody">"Their video editing is absolutely cinematic. My YouTube channel grew from 2K to 50K subs after switching to Pixel Peak."</p>
+        <div class="testimonial-author" itemscope itemprop="author" itemtype="https://schema.org/Person">
+          <div class="author-avatar" aria-hidden="true">S</div>
+          <div>
+            <div class="author-name" itemprop="name">Sarah Johnson</div>
+            <div class="author-role">YouTube Creator, USA</div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card" itemscope itemtype="https://schema.org/Review">
+        <div class="quote-icon" aria-hidden="true">❝</div>
+        <p class="testimonial-text" itemprop="reviewBody">"The logo and branding package they delivered exceeded every expectation. Professional, fast, and very affordable!"</p>
+        <div class="testimonial-author" itemscope itemprop="author" itemtype="https://schema.org/Person">
+          <div class="author-avatar" aria-hidden="true">M</div>
+          <div>
+            <div class="author-name" itemprop="name">Maria Gonzalez</div>
+            <div class="author-role">Brand Owner, Spain</div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-label="Contact Pixel Peak Agency">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Let's Build Something<br/><span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Amazing Together</span></h2>
+        <p style="color:var(--text-secondary);line-height:1.7;margin-bottom:40px;">Have a project in mind? Send us a message and we'll get back to you within 24 hours.</p>
+        <address style="font-style:normal;">
+          <div class="contact-item"><div class="contact-icon" aria-hidden="true">📧</div><div><div class="contact-item-title">Email Us</div><div class="contact-item-val"><a href="mailto:hello@pixelpeakagency.com" style="color:inherit;">hello@pixelpeakagency.com</a></div></div></div>
+          <div class="contact-item"><div class="contact-icon" aria-hidden="true">💬</div><div><div class="contact-item-title">WhatsApp</div><div class="contact-item-val"><a href="https://wa.me/15550000000" style="color:inherit;">+1 (555) 000-0000</a></div></div></div>
+          <div class="contact-item"><div class="contact-icon" aria-hidden="true">🌐</div><div><div class="contact-item-title">Website</div><div class="contact-item-val"><a href="https://www.pixelpeakagency.com" style="color:inherit;">www.pixelpeakagency.com</a></div></div></div>
+          <div class="contact-item"><div class="contact-icon" aria-hidden="true">⏰</div><div><div class="contact-item-title">Working Hours</div><div class="contact-item-val">Mon–Sat: 9AM – 10PM (PKT)</div></div></div>
+        </address>
+      </div>
+      <div class="contact-form">
+        <h3 style="font-size:22px;font-weight:700;margin-bottom:25px;">Send a Message</h3>
+        <div class="form-group">
+          <label class="form-label" for="contactName">Your Name *</label>
+          <input class="form-input" type="text" id="contactName" name="name" placeholder="John Doe" required autocomplete="name"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="contactEmail">Email Address *</label>
+          <input class="form-input" type="email" id="contactEmail" name="email" placeholder="john@example.com" required autocomplete="email"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="contactService">Service Interested In</label>
+          <select class="form-select" id="contactService" name="service">
+            <option value="">Select a service...</option>
+            <option>E-Commerce Website — $50</option>
+            <option>Food Delivery Website — $50</option>
+            <option>Business Website — $50</option>
+            <option>Social Media Video Editing — $15</option>
+            <option>YouTube Vlog Editing — $60</option>
+            <option>Logo Design — $15</option>
+            <option>Business Card Design — $10</option>
+            <option>Thumbnail Design — $20</option>
+            <option>Social Media Posts & Ads Design — $40</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="contactMessage">Message *</label>
+          <textarea class="form-textarea" id="contactMessage" name="message" placeholder="Tell us about your project..." required></textarea>
+        </div>
+        <button class="form-submit" onclick="sendMessage()" type="submit">🚀 Send Message</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer itemscope itemtype="https://schema.org/WPFooter">
+  <div class="footer-grid">
+    <div>
+      <a href="#home" class="footer-brand-logo" aria-label="Pixel Peak Agency">
+        <div class="logo-icon" aria-hidden="true">⚡</div>
+        <span class="logo-text">Pixel Peak Agency</span>
+      </a>
+      <p class="footer-desc">Premium digital agency crafting websites, videos & graphics that help brands grow and convert globally.</p>
+      <div class="social-row" aria-label="Social Media Links">
+        <a href="https://facebook.com/pixelpeakagency" class="social-link" aria-label="Facebook" rel="noopener noreferrer" target="_blank">📘</a>
+        <a href="https://instagram.com/pixelpeakagency" class="social-link" aria-label="Instagram" rel="noopener noreferrer" target="_blank">📷</a>
+        <a href="https://youtube.com/@pixelpeakagency" class="social-link" aria-label="YouTube" rel="noopener noreferrer" target="_blank">▶️</a>
+        <a href="https://linkedin.com/company/pixelpeakagency" class="social-link" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank">💼</a>
+        <a href="https://twitter.com/pixelpeakagency" class="social-link" aria-label="Twitter" rel="noopener noreferrer" target="_blank">🐦</a>
+      </div>
+    </div>
+    <div>
+      <h4 class="footer-col-title">Services</h4>
+      <ul class="footer-links">
+        <li><a href="#services" rel="nofollow">Web Development</a></li>
+        <li><a href="#services">Video Editing</a></li>
+        <li><a href="#services">Logo Design</a></li>
+        <li><a href="#services">Business Cards</a></li>
+        <li><a href="#services">Thumbnails</a></li>
+        <li><a href="#services">Social Media Design</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="footer-col-title">Company</h4>
+      <ul class="footer-links">
+        <li><a href="#home">About Us</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="footer-col-title">Legal</h4>
+      <ul class="footer-links">
+        <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="/terms-of-service.html">Terms of Service</a></li>
+        <li><a href="/refund-policy.html">Refund Policy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 Pixel Peak Agency. All Rights Reserved.</p>
+    <div class="footer-badge">⚡ pixelpeakagency.com</div>
+    <p>Made with ❤️ for the digital world</p>
+  </div>
+</footer>
+
+<!-- SEO TEXT FOOTER (Hidden but crawlable) -->
+<div class="seo-footer-text">
+  <p>Pixel Peak Agency — Your trusted digital partner for <strong>web development</strong>, <strong>video editing</strong>, and <strong>graphic design services</strong>. We specialize in building <strong>e-commerce websites</strong>, <strong>food delivery platforms</strong>, and <strong>professional business websites</strong> starting at $50. Our <strong>video editing services</strong> include social media reels, TikTok videos, and YouTube vlog editing. We also offer <strong>logo design</strong>, <strong>business card design</strong>, <strong>YouTube thumbnail design</strong>, and <strong>social media post design</strong>. Serving clients worldwide from <a href="https://www.pixelpeakagency.com">pixelpeakagency.com</a>.</p>
+</div>
+
+<!-- ORDER MODAL -->
+<div class="modal-overlay" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('orderModal')" aria-label="Close Order Modal">✕</button>
+    <div class="modal-title" id="modalTitle">📋 Place Your Order</div>
+    <div class="modal-subtitle">Fill in the details below and we'll contact you within 24 hours.</div>
+    <div class="selected-service-info" id="selectedServiceInfo" role="status"></div>
+    <div class="form-group">
+      <label class="form-label" for="orderName">Full Name *</label>
+      <input class="form-input" type="text" id="orderName" placeholder="e.g. John Doe" required autocomplete="name"/>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="orderEmail">Email Address *</label>
+      <input class="form-input" type="email" id="orderEmail" placeholder="e.g. john@gmail.com" required autocomplete="email"/>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="orderPhone">WhatsApp / Phone *</label>
+      <input class="form-input" type="tel" id="orderPhone" placeholder="e.g. +1 234 567 890" required autocomplete="tel"/>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="orderDetails">Project Details</label>
+      <textarea class="form-textarea" id="orderDetails" placeholder="Describe your requirements..."></textarea>
+    </div>
+    <button class="form-submit" onclick="placeOrder()">✅ Confirm Order</button>
+  </div>
+</div>
+
+<!-- TOAST CONTAINER -->
+<div class="toast-container" id="toastContainer" role="region" aria-live="polite" aria-label="Notifications"></div>
+
+<!-- AI CHATBOT -->
+<button class="chat-trigger" onclick="toggleChat()" id="chatTrigger" aria-label="Open AI Chat Assistant" aria-expanded="false">
+  🤖
+  <span class="chat-notification" id="chatNotif" aria-label="1 new message">1</span>
+</button>
+<div class="chat-window" id="chatWindow" role="dialog" aria-modal="false" aria-label="Pixel AI Chat Assistant">
+  <div class="chat-header">
+    <div class="chat-avatar" aria-hidden="true">🤖</div>
+    <div>
+      <div class="chat-name">Pixel AI Assistant</div>
+      <div class="chat-status"><span class="status-dot" aria-hidden="true"></span> Online — Always Ready</div>
+    </div>
+    <button class="chat-close" onclick="toggleChat()" aria-label="Close Chat">✕</button>
+  </div>
+  <div class="chat-messages" id="chatMessages" aria-live="polite" aria-label="Chat Messages"></div>
+  <div class="chat-quick-replies" aria-label="Quick Reply Options">
+    <button class="quick-btn" onclick="quickReply('Services & Pricing')">💰 Pricing</button>
+    <button class="quick-btn" onclick="quickReply('How to order')">🛒 Order</button>
+    <button class="quick-btn" onclick="quickReply('Delivery time')">⏱️ Delivery</button>
+    <button class="quick-btn" onclick="quickReply('Revisions policy')">🔁 Revisions</button>
+  </div>
+  <div class="chat-input-area">
+    <input class="chat-input" type="text" placeholder="Type your message..." id="chatInput" onkeydown="if(event.key==='Enter') sendChat()" aria-label="Chat Input"/>
+    <button class="chat-send" onclick="sendChat()" aria-label="Send Message">➤</button>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Media Viewer">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close Lightbox">✕</button>
+  <img id="lightboxImg" class="lightbox-img" src="" alt="Portfolio item preview" style="display:none;" loading="lazy"/>
+  <video id="lightboxVideo" class="lightbox-video" controls style="display:none;" aria-label="Portfolio video"></video>
+</div>
+
+<script>
+// =====================
+// PRELOADER
+// =====================
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    const p = document.getElementById('preloader');
+    p.style.opacity = '0';
+    setTimeout(() => p.style.display = 'none', 500);
+    animateStats();
+    initPortfolio();
+    addBotMessage("👋 Hey there! Welcome to **Pixel Peak Agency**! I'm Pixel AI. Ask me anything about our services, pricing, delivery, or how to order! 🚀");
+  }, 2000);
+});
+
+// =====================
+// CURSOR GLOW
+// =====================
+document.addEventListener('mousemove', (e) => {
+  const glow = document.getElementById('cursorGlow');
+  glow.style.left = e.clientX + 'px';
+  glow.style.top = e.clientY + 'px';
+});
+
+// =====================
+// NAVBAR SCROLL
+// =====================
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// =====================
+// MOBILE MENU
+// =====================
+function openMobileMenu() { document.getElementById('mobileMenu').classList.add('open'); }
+function closeMobileMenu() { document.getElementById('mobileMenu').classList.remove('open'); }
+
+// =====================
+// STATS ANIMATION
+// =====================
+function animateStats() {
+  const stats = [
+    { id: 'stat1', end: 150, suffix: '+' },
+    { id: 'stat2', end: 85, suffix: '+' },
+    { id: 'stat3', end: 12, suffix: '+' },
+    { id: 'stat4', end: 99, suffix: '%' }
+  ];
+  stats.forEach(stat => {
+    let count = 0;
+    const el = document.getElementById(stat.id);
+    const inc = Math.ceil(stat.end / 60);
+    const timer = setInterval(() => {
+      count += inc;
+      if (count >= stat.end) { count = stat.end; clearInterval(timer); }
+      el.textContent = count + stat.suffix;
+    }, 30);
+  });
+}
+
+// =====================
+// SERVICES TABS
+// =====================
+function showService(tab, btn) {
+  document.querySelectorAll('.service-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+  document.getElementById('svc-' + tab).classList.add('active');
+  if(btn) { btn.classList.add('active'); btn.setAttribute('aria-selected','true'); }
+}
+
+// =====================
+// FAQ ACCORDION
+// =====================
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-question').setAttribute('aria-expanded','false'); });
+  if (!isOpen) { item.classList.add('open'); el.setAttribute('aria-expanded','true'); }
+}
+
+// =====================
+// ORDER MODAL
+// =====================
+let currentOrder = {};
+function openOrder(name, price, icon) {
+  currentOrder = { name, price, icon };
+  document.getElementById('selectedServiceInfo').innerHTML = `
+    <div class="selected-service-icon">${icon}</div>
+    <div><div class="selected-service-name">${name}</div><div class="selected-service-price">Price: ${price}</div></div>`;
+  document.getElementById('orderModal').classList.add('active');
+}
+function closeModal(id) { document.getElementById(id).classList.remove('active'); }
+
+function placeOrder() {
+  const name = document.getElementById('orderName').value.trim();
+  const email = document.getElementById('orderEmail').value.trim();
+  const phone = document.getElementById('orderPhone').value.trim();
+  if (!name || !email || !phone) { showToast('⚠️ Please fill in all required fields!', 'error'); return; }
+  closeModal('orderModal');
+  showToast(`🎉 Order Placed for "${currentOrder.name}"! We'll contact you within 24 hours.`, 'success');
+  ['orderName','orderEmail','orderPhone','orderDetails'].forEach(id => document.getElementById(id).value = '');
+}
+
+// =====================
+// CONTACT FORM
+// =====================
+function sendMessage() {
+  const name = document.getElementById('contactName').value.trim();
+  const email = document.getElementById('contactEmail').value.trim();
+  const msg = document.getElementById('contactMessage').value.trim();
+  if (!name || !email || !msg) { showToast('⚠️ Please fill all required fields!', 'error'); return; }
+  showToast('✅ Message sent! We\'ll reply within 24 hours.', 'success');
+  ['contactName','contactEmail','contactMessage'].forEach(id => document.getElementById(id).value = '');
+  document.getElementById('contactService').value = '';
+}
+
+// =====================
+// TOAST
+// =====================
+function showToast(msg, type = 'success') {
+  const container = document.getElementById('toastContainer');
+  const toast = document.createElement('div');
+  toast.className = `toast ${type}`;
+  toast.textContent = msg;
+  container.appendChild(toast);
+  setTimeout(() => toast.classList.add('show'), 100);
+  setTimeout(() => { toast.classList.remove('show'); setTimeout(() => toast.remove(), 400); }, 4000);
+}
+
+// =====================
+// PORTFOLIO
+// =====================
+let portfolioItems = [
+  { id: 1, title: 'E-Commerce Website', category: 'web', type: 'image', src: 'https://placehold.co/600x400/7c3aed/ffffff?text=E-Commerce+Website', isDefault: true },
+  { id: 2, title: 'Food Delivery App', category: 'web', type: 'image', src: 'https://placehold.co/600x400/06b6d4/ffffff?text=Food+Delivery+App', isDefault: true },
+  { id: 3, title: 'YouTube Vlog Edit', category: 'video', type: 'image', src: 'https://placehold.co/600x400/f59e0b/ffffff?text=YouTube+Vlog+Edit', isDefault: true },
+  { id: 4, title: 'Brand Logo Design', category: 'graphics', type: 'image', src: 'https://placehold.co/600x400/ef4444/ffffff?text=Logo+Design', isDefault: true },
+  { id: 5, title: 'Social Media Reels', category: 'video', type: 'image', src: 'https://placehold.co/600x400/8b5cf6/ffffff?text=Social+Media+Reels', isDefault: true },
+  { id: 6, title: 'Business Cards Pack', category: 'graphics', type: 'image', src: 'https://placehold.co/600x400/10b981/ffffff?text=Business+Cards', isDefault: true },
+];
+
+function initPortfolio() { renderPortfolio(portfolioItems); }
+
+function renderPortfolio(items) {
+  const grid = document.getElementById('portfolioGrid');
+  if (items.length === 0) {
+    grid.innerHTML = `<div class="empty-portfolio" role="listitem"><div style="font-size:60px;">📂</div><p>No portfolio items yet. Upload your first work!</p></div>`;
+    return;
+  }
+  grid.innerHTML = items.map(item => `
+    <div class="portfolio-item" role="listitem" data-category="${item.category}">
+      <div class="portfolio-thumb">
+        ${item.type === 'video'
+          ? `<video src="${item.src}" muted loop playsinline aria-label="${item.title} video"></video>`
+          : `<img src="${item.src}" alt="${item.title} — Pixel Peak Agency Portfolio" loading="lazy"/>`}
+        <div class="portfolio-overlay" aria-hidden="true">
+          <button class="overlay-btn" onclick="openLightbox('${item.src}','${item.type}')" aria-label="View ${item.title} full size">🔍 View</button>
+          ${!item.isDefault ? `<button class="overlay-btn delete-btn" onclick="deletePortfolioItem(${item.id})" aria-label="Delete ${item.title}">🗑️</button>` : ''}
+        </div>
+        <span class="media-type-badge" aria-hidden="true">${item.type === 'video' ? '🎬 Video' : '🖼️ Image'}</span>
+      </div>
+      <div class="portfolio-info">
+        <div class="portfolio-item-title">${item.title}</div>
+        <div class="portfolio-item-cat">${item.category}</div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function filterPortfolio(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  if (cat === 'all') { renderPortfolio(portfolioItems); return; }
+  if (cat === 'uploaded') { renderPortfolio(portfolioItems.filter(i => !i.isDefault)); return; }
+  renderPortfolio(portfolioItems.filter(i => i.category === cat));
+}
+
+function handlePortfolioUpload(event) {
+  const files = Array.from(event.target.files);
+  if (!files.length) return;
+  files.forEach(file => {
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      const isVideo = file.type.startsWith('video');
+      portfolioItems.push({ id: Date.now() + Math.random(), title: file.name.replace(/\.[^/.]+$/, ''), category: isVideo ? 'video' : 'graphics', type: isVideo ? 'video' : 'image', src: e.target.result, isDefault: false });
+      renderPortfolio(portfolioItems);
+      showToast(`✅ "${file.name}" uploaded successfully!`, 'success');
+    };
+    reader.readAsDataURL(file);
+  });
+  event.target.value = '';
+}
+
+function deletePortfolioItem(id) {
+  portfolioItems = portfolioItems.filter(i => i.id !== id);
+  renderPortfolio(portfolioItems);
+  showToast('🗑️ Item removed from portfolio.', 'error');
+}
+
+// =====================
+// LIGHTBOX
+// =====================
+function openLightbox(src, type) {
+  const lb = document.getElementById('lightbox');
+  const img = document.getElementById('lightboxImg');
+  const vid = document.getElementById('lightboxVideo');
+  if (type === 'video') { img.style.display = 'none'; vid.style.display = 'block'; vid.src = src; vid.play(); }
+  else { vid.style.display = 'none'; img.style.display = 'block'; img.src = src; }
+  lb.classList.add('active');
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('active');
+  document.getElementById('lightboxVideo').pause();
+  document.getElementById('lightboxVideo').src = '';
+}
+document.getElementById('lightbox').addEventListener('click', function(e) { if (e.target === this) closeLightbox(); });
+
+// =====================
+// AI CHATBOT
+// =====================
+const aiResponses = {
+  'hello': "👋 Hello! Welcome to **Pixel Peak Agency**! How can I help you today?",
+  'hi': "👋 Hi there! Great to meet you! What can I help you with at Pixel Peak Agency? 😊",
+  'services': "🌟 We offer 3 premium services:\n\n🌐 **Web Development** — $50\n🎬 **Video Editing** — from $15\n🎨 **Graphics Design** — from $10\n\nWhich one interests you?",
+  'pricing': "💰 **Full Pricing List:**\n\n🌐 E-Commerce Website: **$50**\n🍕 Food Delivery Website: **$50**\n💼 Business Website: **$50**\n📱 Social Media Video: **$15**\n▶️ YouTube Vlog Edit: **$60**\n✏️ Logo Design: **$15**\n💳 Business Card: **$10**\n🖼️ Thumbnail: **$20**\n📣 Social Media Posts & Ads: **$40**",
+  'price': "💰 **Full Pricing List:**\n\n🌐 Website: **$50** | 📱 SM Video: **$15** | ▶️ YouTube: **$60** | ✏️ Logo: **$15** | 💳 Card: **$10** | 🖼️ Thumbnail: **$20** | 📣 SM Posts: **$40**",
+  'website': "🌐 **Website Services — All $50:**\n\n🛒 E-Commerce Website\n🍕 Food Delivery Website\n💼 Business Website\n\n✅ Mobile Responsive ✅ SEO Optimized ✅ Fast Loading\n\nClick 'Order Now' on any service card to get started!",
+  'video': "🎬 **Video Editing Services:**\n\n📱 Social Media (Reels/TikTok/Shorts) — **$15**\n▶️ YouTube Vlog Editing — **$60**\n\nIncludes: Color Grading, Effects, Captions, Music!",
+  'graphic': "🎨 **Graphics Design Services:**\n\n✏️ Logo Design — **$15**\n💳 Business Card — **$10**\n🖼️ Thumbnail — **$20**\n📣 Social Media Posts & Ads — **$40**",
+  'logo': "✏️ **Logo Design — just $15!**\n\n✅ Unique custom design\n✅ PNG, SVG, PDF formats\n✅ Free revisions\n✅ 1–2 day delivery\n\nClick 'Order Now' on the Logo Design card! 🚀",
+  'order': "🛒 **How to Order:**\n\n1️⃣ Go to **Services** section\n2️⃣ Choose your service\n3️⃣ Click **Order Now**\n4️⃣ Fill your details\n5️⃣ Submit — we reply in 24hrs! ✅",
+  'how to order': "🛒 **How to Order:**\n\n1️⃣ Services → Choose service\n2️⃣ Click Order Now\n3️⃣ Fill details & submit\n4️⃣ We contact you in 24hrs! 🚀",
+  'delivery': "⏱️ **Delivery Times:**\n\n🌐 Websites: 5–10 business days\n📱 SM Videos: 1–2 days\n▶️ YouTube: 2–4 days\n✏️ Logo: 1–2 days\n💳 Card: 24 hours\n🖼️ Thumbnail: 24 hours\n📣 SM Pack: 2–3 days",
+  'delivery time': "⏱️ **Delivery:** Websites: 5–10 days | Videos: 1–4 days | Graphics: 24–48 hrs. We always deliver on time! ⚡",
+  'revision': "🔁 **Free Revisions** — We revise until you're 100% satisfied. No limits, no extra charges! ✅",
+  'revisions policy': "🔁 All services include **FREE unlimited revisions** until you love the result! 💎",
+  'contact': "📞 **Contact Pixel Peak Agency:**\n\n📧 hello@pixelpeakagency.com\n💬 WhatsApp: +1 (555) 000-0000\n🌐 pixelpeakagency.com\n⏰ Mon–Sat: 9AM–10PM (PKT)",
+  'payment': "💳 **Payment Methods:**\n\n💰 PayPal\n💳 Credit/Debit Cards\n🏦 Bank Transfer\n₿ Crypto (USDT/BTC)\n\n50% upfront · 50% on delivery 🔒",
+  'refund': "💰 **Refund Policy:** If we fail to deliver or you're unsatisfied after all revisions — **full refund guaranteed!** 🔒",
+  'seo': "🔍 **SEO Services:** All our websites are built with SEO best practices — proper meta tags, fast loading, mobile responsive, and semantic HTML. This helps your site rank on Google! 🚀",
+  'domain': "🌐 **Domain:** You can get pixelpeakagency.com from Namecheap or GoDaddy for ~$10–15/year. We can help set it up for you! Just ask in the contact form.",
+  'default': "🤔 I'm not sure about that! Ask me about:\n\n• 💰 **Pricing**\n• 🛒 **How to Order**\n• ⏱️ **Delivery Times**\n• 🔁 **Revisions**\n• 📞 **Contact Info**\n• 💳 **Payment Methods**\n\nOr email: **hello@pixelpeakagency.com** 📧"
+};
+
+let chatOpen = false;
+
+function toggleChat() {
+  chatOpen = !chatOpen;
+  document.getElementById('chatWindow').classList.toggle('active', chatOpen);
+  document.getElementById('chatNotif').style.display = chatOpen ? 'none' : 'flex';
+  document.getElementById('chatTrigger').setAttribute('aria-expanded', chatOpen.toString());
+}
+
+function addBotMessage(text) {
+  const msgs = document.getElementById('chatMessages');
+  const typing = document.createElement('div');
+  typing.className = 'msg';
+  typing.setAttribute('aria-live','polite');
+  typing.innerHTML = `<div class="msg-avatar" aria-hidden="true">🤖</div><div class="msg-bubble"><div class="typing-indicator"><div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div></div></div>`;
+  msgs.appendChild(typing);
+  msgs.scrollTop = msgs.scrollHeight;
+  setTimeout(() => {
+    typing.remove();
+    const msg = document.createElement('div');
+    msg.className = 'msg';
+    msg.innerHTML = `<div class="msg-avatar" aria-hidden="true">🤖</div><div class="msg-bubble">${text.replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>').replace(/\n/g,'<br/>')}</div>`;
+    msgs.appendChild(msg);
+    msgs.scrollTop = msgs.scrollHeight;
+  }, 1000);
+}
+
+function addUserMessage(text) {
+  const msgs = document.getElementById('chatMessages');
+  const msg = document.createElement('div');
+  msg.className = 'msg user';
+  msg.innerHTML = `<div class="msg-avatar" aria-hidden="true">👤</div><div class="msg-bubble">${text}</div>`;
+  msgs.appendChild(msg);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function getAIResponse(input) {
+  const lower = input.toLowerCase().trim();
+  for (const key in aiResponses) {
+    if (key !== 'default' && lower.includes(key)) return aiResponses[key];
+  }
+  return aiResponses['default'];
+}
+
+function sendChat() {
+  const input = document.getElementById('chatInput');
+  const text = input.value.trim();
+  if (!text) return;
+  addUserMessage(text);
+  input.value = '';
+  setTimeout(() => addBotMessage(getAIResponse(text)), 300);
+}
+
+function quickReply(text) {
+  if (!chatOpen) { toggleChat(); setTimeout(() => { addUserMessage(text); setTimeout(() => addBotMessage(getAIResponse(text)), 300); }, 300); return; }
+  addUserMessage(text);
+  setTimeout(() => addBotMessage(getAIResponse(text)), 300);
+}
+
+// Close modal on overlay click
+document.getElementById('orderModal').addEventListener('click', function(e) { if (e.target === this) closeModal('orderModal'); });
+
+// Keyboard accessibility
+document.querySelectorAll('.faq-question').forEach(q => {
+  q.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleFaq(this); } });
+});
+</script>
+</body>
+</html>
